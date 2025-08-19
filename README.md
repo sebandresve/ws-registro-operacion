@@ -16,18 +16,23 @@ git clone https://github.com/sebandresve/ws-registro-operacion
 
 Asegúrate de tener instalado Java 8 (JDK 1.8)
 
-3. **Compilar el proyecto**
+3. **Revisa ruta de archivo binario**
+
+La ruta por defecto es: C:/OperacionesBinarias.bin
+puedes cambiar esta ruta en los properties
+
+4. **Compila el proyecto**
 
 Desde la carpeta raíz del proyecto: mvn clean install
 Esto descarga dependencias, compila y empaqueta el .jar
 
-4. **Ejecutar el proyecto**
+5. **Ejecuta el proyecto**
 
 Puedes utilizar cualquier opción:
 a) mvn spring-boot:run
 b) java -jar tu-proyecto-0.0.1-SNAPSHOT.jar
 
-5. **Probar Endpoint**
+6. **Prueba el Endpoint**
 
 http://localhost:8080/api/consulta
 
